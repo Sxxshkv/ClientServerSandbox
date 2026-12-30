@@ -9,3 +9,15 @@ C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\Even
 C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\refint\EventWithException.dll
 C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.pdb
 C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\ref\EventWithException.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\bin\Debug\netcoreapp10.0\EventWithException.deps.json
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\bin\Debug\netcoreapp10.0\EventWithException.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\bin\Debug\netcoreapp10.0\EventWithException.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.sourcelink.json
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\refint\EventWithException.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\ref\EventWithException.dll

@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netcoreapp10.0</TargetFramework>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <RootNamespace>Processor</RootNamespace>
+        <LangVersion>9</LangVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Utilities\EventWithException\EventWithException.csproj" />
+      <ProjectReference Include="..\..\Utilities\Extensions\Extensions.csproj" />
+      <ProjectReference Include="..\..\Utilities\Operation\Operation.csproj" />
+      <ProjectReference Include="..\Clock\Clock.csproj" />
+    </ItemGroup>
+
+</Project>

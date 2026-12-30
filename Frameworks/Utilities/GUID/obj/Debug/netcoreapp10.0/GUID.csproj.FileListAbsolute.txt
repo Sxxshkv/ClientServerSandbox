@@ -9,3 +9,15 @@ C:\Sandbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.dll
 C:\Sandbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\refint\GUID.dll
 C:\Sandbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.pdb
 C:\Sandbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\ref\GUID.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\bin\Debug\netcoreapp10.0\GUID.deps.json
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\bin\Debug\netcoreapp10.0\GUID.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\bin\Debug\netcoreapp10.0\GUID.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.sourcelink.json
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\refint\GUID.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\GUID.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\GUID\obj\Debug\netcoreapp10.0\ref\GUID.dll

@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <LangVersion>9</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyTitle>Server</AssemblyTitle>
+    <Product>Server</Product>
+    <Copyright>Copyright ©  2026</Copyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>Server</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Frameworks\CommonProtocols\PlayerProtocols\PlayerProtocols.csproj" />
+    <ProjectReference Include="..\..\Frameworks\CommonProtocols\ProtocolsExceptions\ProtocolsExceptions.csproj" />
+    <ProjectReference Include="..\..\Frameworks\LiteNetLib\LiteNetLib.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Clock\Clock.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\DIContainer\DIContainer.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\ExceptionHandler\ExceptionHandler.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Monitoring\Monitoring.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Network\ExceptionLogger\ExceptionLogger.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Network\HighLevel\Client\Client.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Network\HighLevel\Common\Common.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Network\HighLevel\Server\Server.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Network\LiteNetLibAdapter\LiteNetLibAdapter.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Processes\Processes.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Serializer\Serializer.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Services\Timer\Timer.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\EventWithException\EventWithException.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\Extensions\Extensions.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\GUID\GUID.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\NetworkStateMachine\NetworkStateMachine.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\NetworkUtilities\NetworkUtilities.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\Operation\Operation.csproj" />
+    <ProjectReference Include="..\..\Frameworks\Utilities\Serialization\Serialization.csproj" />
+  </ItemGroup>
+</Project>

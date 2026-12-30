@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    ".NETFramework,Version=v4.7.1": {
+    "net471": {
       "Microsoft.NETFramework.ReferenceAssemblies/1.0.3": {
         "type": "package",
         "dependencies": {
@@ -15,7 +15,7 @@
         }
       }
     },
-    ".NETStandard,Version=v2.0": {
+    "netstandard2.0": {
       "Microsoft.NETCore.Platforms/1.1.0": {
         "type": "package",
         "compile": {
@@ -41,7 +41,7 @@
         }
       }
     },
-    ".NETStandard,Version=v2.1": {},
+    "netstandard2.1": {},
     "net5.0": {},
     "net6.0": {
       "Microsoft.NET.ILLink.Analyzers/7.0.100-1.23211.1": {
@@ -72,7 +72,7 @@
       }
     },
     "net8.0": {
-      "Microsoft.NET.ILLink.Tasks/8.0.23": {
+      "Microsoft.NET.ILLink.Tasks/8.0.34": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
@@ -128,10 +128,10 @@
         "tools/net7.0/illink.runtimeconfig.json"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/8.0.23": {
-      "sha512": "GqHiB1HbbODWPbY/lc5xLQH8siEEhNA0ptpJCC6X6adtAYNEzu5ZlqV3YHA3Gh7fuEwgA8XqVwMtH2KNtuQM1Q==",
+    "Microsoft.NET.ILLink.Tasks/8.0.34": {
+      "sha512": "AoMGwI/388svzARQ2NYC25vFOQGcf13FgQWv61TwPAdPUMOejXpQxBQHrQpXfqM7vqxxj1E3SAkX/OkE2cuChw==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/8.0.23",
+      "path": "microsoft.net.illink.tasks/8.0.34",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -145,7 +145,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.8.0.23.nupkg.sha512",
+        "microsoft.net.illink.tasks.8.0.34.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net472/ILLink.Tasks.dll",
         "tools/net472/ILLink.Tasks.dll.config",
@@ -716,13 +716,9 @@
     }
   },
   "projectFileDependencyGroups": {
-    ".NETFramework,Version=v4.7.1": [
+    "net471": [
       "Microsoft.NETFramework.ReferenceAssemblies >= 1.0.3"
     ],
-    ".NETStandard,Version=v2.0": [
-      "NETStandard.Library >= 2.0.3"
-    ],
-    ".NETStandard,Version=v2.1": [],
     "net5.0": [],
     "net6.0": [
       "Microsoft.NET.ILLink.Analyzers >= 7.0.100-1.23211.1",
@@ -733,24 +729,28 @@
       "Microsoft.NET.ILLink.Tasks >= 7.0.100-1.23211.1"
     ],
     "net8.0": [
-      "Microsoft.NET.ILLink.Tasks >= 8.0.23"
-    ]
+      "Microsoft.NET.ILLink.Tasks >= 8.0.34"
+    ],
+    "netstandard2.0": [
+      "NETStandard.Library >= 2.0.3"
+    ],
+    "netstandard2.1": []
   },
   "packageFolders": {
-    "C:\\Users\\a_voytenko\\.nuget\\packages\\": {}
+    "C:\\Users\\voite\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.3.1",
     "restore": {
-      "projectUniqueName": "C:\\Sandbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj",
+      "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj",
       "projectName": "LiteNetLib",
-      "projectPath": "C:\\Sandbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj",
-      "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-      "outputPath": "C:\\Sandbox\\Frameworks\\LiteNetLib\\obj\\",
+      "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj",
+      "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+      "outputPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\LiteNetLib\\obj\\",
       "projectStyle": "PackageReference",
       "crossTargeting": true,
       "configFilePaths": [
-        "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net471",
@@ -765,31 +765,38 @@
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
+        "net471": {
+          "framework": "net471",
+          "targetAlias": "net471",
+          "projectReferences": {}
+        },
         "net5.0": {
+          "framework": "net5.0",
           "targetAlias": "net5.0",
           "projectReferences": {}
         },
         "net6.0": {
+          "framework": "net6.0",
           "targetAlias": "net6.0",
           "projectReferences": {}
         },
         "net7.0": {
+          "framework": "net7.0",
           "targetAlias": "net7.0",
           "projectReferences": {}
         },
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         },
-        "net471": {
-          "targetAlias": "net471",
-          "projectReferences": {}
-        },
         "netstandard2.0": {
+          "framework": "netstandard2.0",
           "targetAlias": "netstandard2.0",
           "projectReferences": {}
         },
         "netstandard2.1": {
+          "framework": "netstandard2.1",
           "targetAlias": "netstandard2.1",
           "projectReferences": {}
         }
@@ -804,10 +811,24 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
+      "net471": {
+        "framework": "net471",
+        "targetAlias": "net471",
+        "dependencies": {
+          "Microsoft.NETFramework.ReferenceAssemblies": {
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[1.0.3, )",
+            "autoReferenced": true
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405\\RuntimeIdentifierGraph.json"
+      },
       "net5.0": {
+        "framework": "net5.0",
         "targetAlias": "net5.0",
         "imports": [
           "net461",
@@ -839,9 +860,10 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405\\RuntimeIdentifierGraph.json"
       },
       "net6.0": {
+        "framework": "net6.0",
         "targetAlias": "net6.0",
         "dependencies": {
           "Microsoft.NET.ILLink.Analyzers": {
@@ -887,9 +909,10 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405\\RuntimeIdentifierGraph.json"
       },
       "net7.0": {
+        "framework": "net7.0",
         "targetAlias": "net7.0",
         "dependencies": {
           "Microsoft.NET.ILLink.Analyzers": {
@@ -935,15 +958,16 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405\\RuntimeIdentifierGraph.json"
       },
       "net8.0": {
+        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[8.0.23, )",
+            "version": "[8.0.34, )",
             "autoReferenced": true
           }
         },
@@ -961,15 +985,15 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[8.0.23, 8.0.23]"
+            "version": "[8.0.34, 8.0.34]"
           },
           {
             "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.23, 8.0.23]"
+            "version": "[8.0.34, 8.0.34]"
           },
           {
             "name": "Microsoft.WindowsDesktop.App.Ref",
-            "version": "[8.0.23, 8.0.23]"
+            "version": "[8.0.34, 8.0.34]"
           }
         ],
         "frameworkReferences": {
@@ -977,21 +1001,10 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
-      },
-      "net471": {
-        "targetAlias": "net471",
-        "dependencies": {
-          "Microsoft.NETFramework.ReferenceAssemblies": {
-            "suppressParent": "All",
-            "target": "Package",
-            "version": "[1.0.3, )",
-            "autoReferenced": true
-          }
-        },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json"
       },
       "netstandard2.0": {
+        "framework": "netstandard2.0",
         "targetAlias": "netstandard2.0",
         "dependencies": {
           "NETStandard.Library": {
@@ -1012,9 +1025,10 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405\\RuntimeIdentifierGraph.json"
       },
       "netstandard2.1": {
+        "framework": "netstandard2.1",
         "targetAlias": "netstandard2.1",
         "imports": [
           "net461",
@@ -1027,18 +1041,12 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "NETStandard.Library.Ref",
-            "version": "[2.1.0, 2.1.0]"
-          }
-        ],
         "frameworkReferences": {
           "NETStandard.Library": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405\\RuntimeIdentifierGraph.json"
       }
     }
   }

@@ -9,3 +9,15 @@ C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.csproj.Core
 C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.dll
 C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.xml
 C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.pdb
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.deps.json
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.dll
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.pdb
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.xml
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.sourcelink.json
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.dll
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.xml
+D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.pdb

@@ -1,6 +1,6 @@
 is_global = true
 build_property.RootNamespace = LiteNetLib
-build_property.ProjectDir = C:\Sandbox\Frameworks\LiteNetLib\
+build_property.ProjectDir = D:\GIT\ClientServerSanbox\Frameworks\LiteNetLib\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTUseWindowsUIXamlProjections = false

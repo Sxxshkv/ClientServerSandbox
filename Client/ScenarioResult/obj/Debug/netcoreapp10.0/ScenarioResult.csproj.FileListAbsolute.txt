@@ -9,3 +9,15 @@ C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.dll
 C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\refint\ScenarioResult.dll
 C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.pdb
 C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ref\ScenarioResult.dll
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\bin\Debug\netcoreapp10.0\ScenarioResult.deps.json
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\bin\Debug\netcoreapp10.0\ScenarioResult.dll
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\bin\Debug\netcoreapp10.0\ScenarioResult.pdb
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.sourcelink.json
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.dll
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\refint\ScenarioResult.dll
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.pdb
+D:\GIT\ClientServerSanbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ref\ScenarioResult.dll

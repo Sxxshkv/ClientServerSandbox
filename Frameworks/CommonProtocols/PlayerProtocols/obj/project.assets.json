@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net10.0": {
+    "netcoreapp10.0": {
       "Clock/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -295,25 +295,25 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net10.0": [
+    "netcoreapp10.0": [
       "Common >= 1.0.0",
       "Operation >= 1.0.0"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\a_voytenko\\.nuget\\packages\\": {}
+    "C:\\Users\\voite\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Sandbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj",
+      "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj",
       "projectName": "PlayerProtocols",
-      "projectPath": "C:\\Sandbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj",
-      "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-      "outputPath": "C:\\Sandbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\obj\\",
+      "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj",
+      "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+      "outputPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "netcoreapp10.0"
@@ -322,14 +322,15 @@
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net10.0": {
+        "netcoreapp10.0": {
+          "framework": "net10.0",
           "targetAlias": "netcoreapp10.0",
           "projectReferences": {
-            "C:\\Sandbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\Operation\\Operation.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\Operation\\Operation.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Operation\\Operation.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Operation\\Operation.csproj"
             }
           }
         }
@@ -344,10 +345,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
-      "net10.0": {
+      "netcoreapp10.0": {
+        "framework": "net10.0",
         "targetAlias": "netcoreapp10.0",
         "imports": [
           "net461",
@@ -365,7 +367,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

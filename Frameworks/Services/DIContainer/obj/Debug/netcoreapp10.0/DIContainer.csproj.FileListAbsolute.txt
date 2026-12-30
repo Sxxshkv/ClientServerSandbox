@@ -9,3 +9,15 @@ C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.
 C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\refint\DIContainer.dll
 C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.pdb
 C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\ref\DIContainer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\bin\Debug\netcoreapp10.0\DIContainer.deps.json
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\bin\Debug\netcoreapp10.0\DIContainer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\bin\Debug\netcoreapp10.0\DIContainer.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.sourcelink.json
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\refint\DIContainer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\ref\DIContainer.dll

@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Sandbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj": {}
+    "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj": {}
   },
   "projects": {
-    "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj": {
+    "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj",
+        "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj",
         "projectName": "Monitoring",
-        "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj",
-        "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-        "outputPath": "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\obj\\",
+        "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj",
+        "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+        "outputPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "netcoreapp10.0"
@@ -23,14 +23,15 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0": {
+          "netcoreapp10.0": {
+            "framework": "net10.0",
             "targetAlias": "netcoreapp10.0",
             "projectReferences": {
-              "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj": {
-                "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj"
+              "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj": {
+                "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj"
               },
-              "C:\\Sandbox\\Frameworks\\Utilities\\GUID\\GUID.csproj": {
-                "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\GUID\\GUID.csproj"
+              "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\GUID\\GUID.csproj": {
+                "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\GUID\\GUID.csproj"
               }
             }
           }
@@ -45,10 +46,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
-        "net10.0": {
+        "netcoreapp10.0": {
+          "framework": "net10.0",
           "targetAlias": "netcoreapp10.0",
           "imports": [
             "net461",
@@ -66,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -344,17 +346,17 @@
         }
       }
     },
-    "C:\\Sandbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj": {
+    "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Sandbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj",
+        "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj",
         "projectName": "ExceptionLogger",
-        "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj",
-        "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-        "outputPath": "C:\\Sandbox\\Frameworks\\Services\\Network\\ExceptionLogger\\obj\\",
+        "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\ExceptionLogger\\ExceptionLogger.csproj",
+        "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+        "outputPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\ExceptionLogger\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "netcoreapp10.0"
@@ -363,11 +365,12 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0": {
+          "netcoreapp10.0": {
+            "framework": "net10.0",
             "targetAlias": "netcoreapp10.0",
             "projectReferences": {
-              "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj": {
-                "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj"
+              "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj": {
+                "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj"
               }
             }
           }
@@ -382,10 +385,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
-        "net10.0": {
+        "netcoreapp10.0": {
+          "framework": "net10.0",
           "targetAlias": "netcoreapp10.0",
           "imports": [
             "net461",
@@ -403,7 +407,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -681,17 +685,17 @@
         }
       }
     },
-    "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj": {
+    "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj",
+        "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj",
         "projectName": "Extensions",
-        "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj",
-        "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-        "outputPath": "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\obj\\",
+        "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj",
+        "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+        "outputPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "netcoreapp10.0"
@@ -700,7 +704,8 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0": {
+          "netcoreapp10.0": {
+            "framework": "net10.0",
             "targetAlias": "netcoreapp10.0",
             "projectReferences": {}
           }
@@ -715,10 +720,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
-        "net10.0": {
+        "netcoreapp10.0": {
+          "framework": "net10.0",
           "targetAlias": "netcoreapp10.0",
           "imports": [
             "net461",
@@ -736,7 +742,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1014,17 +1020,17 @@
         }
       }
     },
-    "C:\\Sandbox\\Frameworks\\Utilities\\GUID\\GUID.csproj": {
+    "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\GUID\\GUID.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Sandbox\\Frameworks\\Utilities\\GUID\\GUID.csproj",
+        "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\GUID\\GUID.csproj",
         "projectName": "GUID",
-        "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\GUID\\GUID.csproj",
-        "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-        "outputPath": "C:\\Sandbox\\Frameworks\\Utilities\\GUID\\obj\\",
+        "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\GUID\\GUID.csproj",
+        "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+        "outputPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\GUID\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "netcoreapp10.0"
@@ -1033,7 +1039,8 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net10.0": {
+          "netcoreapp10.0": {
+            "framework": "net10.0",
             "targetAlias": "netcoreapp10.0",
             "projectReferences": {}
           }
@@ -1048,10 +1055,11 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.100"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
-        "net10.0": {
+        "netcoreapp10.0": {
+          "framework": "net10.0",
           "targetAlias": "netcoreapp10.0",
           "imports": [
             "net461",
@@ -1069,7 +1077,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

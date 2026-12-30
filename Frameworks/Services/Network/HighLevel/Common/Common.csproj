@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netcoreapp10.0</TargetFramework>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <LangVersion>9</LangVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\..\..\Utilities\EventWithException\EventWithException.csproj" />
+      <ProjectReference Include="..\..\..\..\Utilities\Extensions\Extensions.csproj" />
+      <ProjectReference Include="..\..\..\..\Utilities\GUID\GUID.csproj" />
+      <ProjectReference Include="..\..\..\..\Utilities\NetworkStateMachine\NetworkStateMachine.csproj" />
+      <ProjectReference Include="..\..\..\..\Utilities\NetworkUtilities\NetworkUtilities.csproj" />
+      <ProjectReference Include="..\..\..\..\Utilities\Operation\Operation.csproj" />
+      <ProjectReference Include="..\..\..\Clock\Clock.csproj" />
+      <ProjectReference Include="..\..\..\Processes\Processes.csproj" />
+      <ProjectReference Include="..\..\..\Serializer\Serializer.csproj" />
+      <ProjectReference Include="..\..\..\Timer\Timer.csproj" />
+      <ProjectReference Include="..\..\ExceptionLogger\ExceptionLogger.csproj" />
+      <ProjectReference Include="..\..\LiteNetLibAdapter\LiteNetLibAdapter.csproj" />
+    </ItemGroup>
+
+</Project>

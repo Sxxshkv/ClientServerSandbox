@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProtocolsExceptions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aba5452f4856731c59af7ccc32b1c66cd274b255")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProtocolsExceptions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProtocolsExceptions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

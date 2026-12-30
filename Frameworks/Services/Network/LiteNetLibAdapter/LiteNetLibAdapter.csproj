@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>netcoreapp10.0</TargetFramework>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <LangVersion>9</LangVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\..\LiteNetLib\LiteNetLib.csproj" />
+      <ProjectReference Include="..\..\..\Utilities\EventWithException\EventWithException.csproj" />
+      <ProjectReference Include="..\..\..\Utilities\NetworkStateMachine\NetworkStateMachine.csproj" />
+      <ProjectReference Include="..\..\..\Utilities\NetworkUtilities\NetworkUtilities.csproj" />
+      <ProjectReference Include="..\..\Clock\Clock.csproj" />
+      <ProjectReference Include="..\ExceptionLogger\ExceptionLogger.csproj" />
+    </ItemGroup>
+
+</Project>

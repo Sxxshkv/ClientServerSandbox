@@ -9,3 +9,15 @@ C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.dll
 C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\refint\Timer.dll
 C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.pdb
 C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\ref\Timer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\bin\Debug\netcoreapp10.0\Timer.deps.json
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\bin\Debug\netcoreapp10.0\Timer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\bin\Debug\netcoreapp10.0\Timer.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.sourcelink.json
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\refint\Timer.dll
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\ref\Timer.dll

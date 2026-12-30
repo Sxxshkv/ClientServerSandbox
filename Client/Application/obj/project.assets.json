@@ -1,7 +1,7 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net10.0": {
+    "netcoreapp10.0": {
       "Client/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -409,7 +409,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net10.0": [
+    "netcoreapp10.0": [
       "Client >= 1.0.0",
       "Clock >= 1.0.0",
       "Common >= 1.0.0",
@@ -433,19 +433,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\a_voytenko\\.nuget\\packages\\": {}
+    "C:\\Users\\voite\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Sandbox\\Client\\Application\\Application.csproj",
+      "projectUniqueName": "D:\\GIT\\ClientServerSanbox\\Client\\Application\\Application.csproj",
       "projectName": "Application",
-      "projectPath": "C:\\Sandbox\\Client\\Application\\Application.csproj",
-      "packagesPath": "C:\\Users\\a_voytenko\\.nuget\\packages\\",
-      "outputPath": "C:\\Sandbox\\Client\\Application\\obj\\",
+      "projectPath": "D:\\GIT\\ClientServerSanbox\\Client\\Application\\Application.csproj",
+      "packagesPath": "C:\\Users\\voite\\.nuget\\packages\\",
+      "outputPath": "D:\\GIT\\ClientServerSanbox\\Client\\Application\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\a_voytenko\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\voite\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "netcoreapp10.0"
@@ -454,68 +454,69 @@
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net10.0": {
+        "netcoreapp10.0": {
+          "framework": "net10.0",
           "targetAlias": "netcoreapp10.0",
           "projectReferences": {
-            "C:\\Sandbox\\Client\\ScenarioResult\\ScenarioResult.csproj": {
-              "projectPath": "C:\\Sandbox\\Client\\ScenarioResult\\ScenarioResult.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Client\\ScenarioResult\\ScenarioResult.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Client\\ScenarioResult\\ScenarioResult.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\PlayerProtocols\\PlayerProtocols.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\CommonProtocols\\ProtocolsExceptions\\ProtocolsExceptions.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\CommonProtocols\\ProtocolsExceptions\\ProtocolsExceptions.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\ProtocolsExceptions\\ProtocolsExceptions.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\CommonProtocols\\ProtocolsExceptions\\ProtocolsExceptions.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\LiteNetLib\\LiteNetLib.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Clock\\Clock.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Clock\\Clock.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Clock\\Clock.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Clock\\Clock.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\DIContainer\\DIContainer.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\DIContainer\\DIContainer.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\DIContainer\\DIContainer.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\DIContainer\\DIContainer.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\ExceptionHandler\\ExceptionHandler.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\ExceptionHandler\\ExceptionHandler.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\ExceptionHandler\\ExceptionHandler.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\ExceptionHandler\\ExceptionHandler.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Monitoring\\Monitoring.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Network\\HighLevel\\Client\\Client.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Network\\HighLevel\\Client\\Client.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\HighLevel\\Client\\Client.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\HighLevel\\Client\\Client.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\HighLevel\\Common\\Common.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Network\\LiteNetLibAdapter\\LiteNetLibAdapter.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Network\\LiteNetLibAdapter\\LiteNetLibAdapter.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\LiteNetLibAdapter\\LiteNetLibAdapter.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Network\\LiteNetLibAdapter\\LiteNetLibAdapter.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Processes\\Processes.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Processes\\Processes.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Processes\\Processes.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Processes\\Processes.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Serializer\\Serializer.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Serializer\\Serializer.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Serializer\\Serializer.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Serializer\\Serializer.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Services\\Timer\\Timer.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Services\\Timer\\Timer.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Timer\\Timer.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Services\\Timer\\Timer.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\EventWithException\\EventWithException.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\EventWithException\\EventWithException.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\EventWithException\\EventWithException.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\EventWithException\\EventWithException.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Extensions\\Extensions.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\NetworkStateMachine\\NetworkStateMachine.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\NetworkStateMachine\\NetworkStateMachine.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\NetworkStateMachine\\NetworkStateMachine.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\NetworkStateMachine\\NetworkStateMachine.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\NetworkUtilities\\NetworkUtilities.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\NetworkUtilities\\NetworkUtilities.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\NetworkUtilities\\NetworkUtilities.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\NetworkUtilities\\NetworkUtilities.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\Operation\\Operation.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\Operation\\Operation.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Operation\\Operation.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Operation\\Operation.csproj"
             },
-            "C:\\Sandbox\\Frameworks\\Utilities\\Serialization\\Serialization.csproj": {
-              "projectPath": "C:\\Sandbox\\Frameworks\\Utilities\\Serialization\\Serialization.csproj"
+            "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Serialization\\Serialization.csproj": {
+              "projectPath": "D:\\GIT\\ClientServerSanbox\\Frameworks\\Utilities\\Serialization\\Serialization.csproj"
             }
           }
         }
@@ -530,10 +531,11 @@
         "auditLevel": "low",
         "auditMode": "all"
       },
-      "SdkAnalysisLevel": "10.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
-      "net10.0": {
+      "netcoreapp10.0": {
+        "framework": "net10.0",
         "targetAlias": "netcoreapp10.0",
         "imports": [
           "net461",
@@ -551,7 +553,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Users\\voite\\.dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

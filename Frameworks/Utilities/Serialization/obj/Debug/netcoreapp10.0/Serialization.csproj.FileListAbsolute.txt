@@ -9,3 +9,15 @@ C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serializa
 C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\refint\Serialization.dll
 C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.pdb
 C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\ref\Serialization.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\bin\Debug\netcoreapp10.0\Serialization.deps.json
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\bin\Debug\netcoreapp10.0\Serialization.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\bin\Debug\netcoreapp10.0\Serialization.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.GeneratedMSBuildEditorConfig.editorconfig
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.AssemblyInfoInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.AssemblyInfo.cs
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.csproj.CoreCompileInputs.cache
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.sourcelink.json
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\refint\Serialization.dll
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.pdb
+D:\GIT\ClientServerSanbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\ref\Serialization.dll
