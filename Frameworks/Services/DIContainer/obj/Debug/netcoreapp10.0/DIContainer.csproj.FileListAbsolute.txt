@@ -1,0 +1,11 @@
+C:\Sandbox\Frameworks\Services\DIContainer\bin\Debug\netcoreapp10.0\DIContainer.deps.json
+C:\Sandbox\Frameworks\Services\DIContainer\bin\Debug\netcoreapp10.0\DIContainer.dll
+C:\Sandbox\Frameworks\Services\DIContainer\bin\Debug\netcoreapp10.0\DIContainer.pdb
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.dll
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\refint\DIContainer.dll
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\DIContainer.pdb
+C:\Sandbox\Frameworks\Services\DIContainer\obj\Debug\netcoreapp10.0\ref\DIContainer.dll

@@ -1,0 +1,11 @@
+C:\Sandbox\Frameworks\Utilities\Operation\bin\Debug\netcoreapp10.0\Operation.deps.json
+C:\Sandbox\Frameworks\Utilities\Operation\bin\Debug\netcoreapp10.0\Operation.dll
+C:\Sandbox\Frameworks\Utilities\Operation\bin\Debug\netcoreapp10.0\Operation.pdb
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\Operation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\Operation.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\Operation.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\Operation.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\Operation.dll
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\refint\Operation.dll
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\Operation.pdb
+C:\Sandbox\Frameworks\Utilities\Operation\obj\Debug\netcoreapp10.0\ref\Operation.dll

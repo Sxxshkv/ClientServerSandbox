@@ -1,0 +1,11 @@
+C:\Sandbox\Client\ScenarioResult\bin\Debug\netcoreapp10.0\ScenarioResult.deps.json
+C:\Sandbox\Client\ScenarioResult\bin\Debug\netcoreapp10.0\ScenarioResult.dll
+C:\Sandbox\Client\ScenarioResult\bin\Debug\netcoreapp10.0\ScenarioResult.pdb
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.AssemblyInfoInputs.cache
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.AssemblyInfo.cs
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.csproj.CoreCompileInputs.cache
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.dll
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\refint\ScenarioResult.dll
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ScenarioResult.pdb
+C:\Sandbox\Client\ScenarioResult\obj\Debug\netcoreapp10.0\ref\ScenarioResult.dll

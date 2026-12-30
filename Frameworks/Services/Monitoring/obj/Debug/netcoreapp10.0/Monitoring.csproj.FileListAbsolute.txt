@@ -1,0 +1,17 @@
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\Monitoring.deps.json
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\Monitoring.dll
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\Monitoring.pdb
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\Extensions.dll
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\GUID.dll
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\Extensions.pdb
+C:\Sandbox\Frameworks\Services\Monitoring\bin\Debug\netcoreapp10.0\GUID.pdb
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.csproj.AssemblyReference.cache
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.csproj.Up2Date
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.dll
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\refint\Monitoring.dll
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\Monitoring.pdb
+C:\Sandbox\Frameworks\Services\Monitoring\obj\Debug\netcoreapp10.0\ref\Monitoring.dll

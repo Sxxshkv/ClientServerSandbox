@@ -1,0 +1,15 @@
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\bin\Debug\netcoreapp10.0\NetworkUtilities.deps.json
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\bin\Debug\netcoreapp10.0\NetworkUtilities.dll
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\bin\Debug\netcoreapp10.0\NetworkUtilities.pdb
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\bin\Debug\netcoreapp10.0\Serialization.dll
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\bin\Debug\netcoreapp10.0\Serialization.pdb
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.csproj.AssemblyReference.cache
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkU.40657421.Up2Date
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.dll
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\refint\NetworkUtilities.dll
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\NetworkUtilities.pdb
+C:\Sandbox\Frameworks\Utilities\NetworkUtilities\obj\Debug\netcoreapp10.0\ref\NetworkUtilities.dll

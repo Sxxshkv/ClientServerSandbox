@@ -1,0 +1,11 @@
+C:\Sandbox\Frameworks\Utilities\EventWithException\bin\Debug\netcoreapp10.0\EventWithException.deps.json
+C:\Sandbox\Frameworks\Utilities\EventWithException\bin\Debug\netcoreapp10.0\EventWithException.dll
+C:\Sandbox\Frameworks\Utilities\EventWithException\bin\Debug\netcoreapp10.0\EventWithException.pdb
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.dll
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\refint\EventWithException.dll
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\EventWithException.pdb
+C:\Sandbox\Frameworks\Utilities\EventWithException\obj\Debug\netcoreapp10.0\ref\EventWithException.dll

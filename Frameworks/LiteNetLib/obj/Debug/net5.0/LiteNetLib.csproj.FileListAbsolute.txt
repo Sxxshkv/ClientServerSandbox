@@ -1,0 +1,13 @@
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\net5.0\LiteNetLib.deps.json
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\net5.0\LiteNetLib.dll
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\net5.0\LiteNetLib.pdb
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\net5.0\LiteNetLib.xml
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.AssemblyInfo.cs
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.dll
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\refint\LiteNetLib.dll
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.xml
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\LiteNetLib.pdb
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\net5.0\ref\LiteNetLib.dll

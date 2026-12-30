@@ -1,0 +1,11 @@
+C:\Sandbox\Frameworks\Utilities\Serialization\bin\Debug\netcoreapp10.0\Serialization.deps.json
+C:\Sandbox\Frameworks\Utilities\Serialization\bin\Debug\netcoreapp10.0\Serialization.dll
+C:\Sandbox\Frameworks\Utilities\Serialization\bin\Debug\netcoreapp10.0\Serialization.pdb
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.dll
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\refint\Serialization.dll
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\Serialization.pdb
+C:\Sandbox\Frameworks\Utilities\Serialization\obj\Debug\netcoreapp10.0\ref\Serialization.dll

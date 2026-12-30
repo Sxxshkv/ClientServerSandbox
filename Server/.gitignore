@@ -1,0 +1,24 @@
+# Mac
+**/.DS_Store/
+
+# IDE temp files
+ExportedObj/
+.idea/
+.vs/
+.gradle/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.vsconfig
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db

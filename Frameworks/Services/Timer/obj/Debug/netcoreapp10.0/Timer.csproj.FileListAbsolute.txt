@@ -1,0 +1,11 @@
+C:\Sandbox\Frameworks\Services\Timer\bin\Debug\netcoreapp10.0\Timer.deps.json
+C:\Sandbox\Frameworks\Services\Timer\bin\Debug\netcoreapp10.0\Timer.dll
+C:\Sandbox\Frameworks\Services\Timer\bin\Debug\netcoreapp10.0\Timer.pdb
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.dll
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\refint\Timer.dll
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\Timer.pdb
+C:\Sandbox\Frameworks\Services\Timer\obj\Debug\netcoreapp10.0\ref\Timer.dll

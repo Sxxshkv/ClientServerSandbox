@@ -1,0 +1,15 @@
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\bin\Debug\netcoreapp10.0\NetworkStateMachine.deps.json
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\bin\Debug\netcoreapp10.0\NetworkStateMachine.dll
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\bin\Debug\netcoreapp10.0\NetworkStateMachine.pdb
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\bin\Debug\netcoreapp10.0\EventWithException.dll
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\bin\Debug\netcoreapp10.0\EventWithException.pdb
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.csproj.AssemblyReference.cache
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.AssemblyInfo.cs
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkS.FC08DD5E.Up2Date
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.dll
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\refint\NetworkStateMachine.dll
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\NetworkStateMachine.pdb
+C:\Sandbox\Frameworks\Utilities\NetworkStateMachine\obj\Debug\netcoreapp10.0\ref\NetworkStateMachine.dll

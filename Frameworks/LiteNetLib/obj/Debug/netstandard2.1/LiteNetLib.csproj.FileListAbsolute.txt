@@ -1,0 +1,11 @@
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.deps.json
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.dll
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.pdb
+C:\Sandbox\Frameworks\LiteNetLib\bin\Debug\netstandard2.1\LiteNetLib.xml
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.AssemblyInfoInputs.cache
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.AssemblyInfo.cs
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.csproj.CoreCompileInputs.cache
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.dll
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.xml
+C:\Sandbox\Frameworks\LiteNetLib\obj\Debug\netstandard2.1\LiteNetLib.pdb
